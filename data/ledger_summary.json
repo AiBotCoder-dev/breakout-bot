@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-05T02:58:45.247572+00:00",
-  "equity": 88063.94,
-  "cash": 87502.27,
+  "generated_utc": "2026-12-08T07:12:44.400241+00:00",
+  "equity": 88131.88,
+  "cash": 87503.99,
   "closed_round_trips": 139,
   "wins": 32,
   "losses": 107,
@@ -10,14 +10,14 @@
   "avg_win": 48.9,
   "avg_loss": -52.42,
   "expectancy_per_trade": -29.1,
-  "open_positions": 5,
-  "unrealized_pnl": -61.0,
+  "open_positions": 4,
+  "unrealized_pnl": -26.0,
   "by_source": {
     "fullscan_momentum_call": {
-      "n": 195,
-      "wins": 51,
-      "win_rate": 26.0,
-      "pnl": -5618.0
+      "n": 196,
+      "wins": 52,
+      "win_rate": 27.0,
+      "pnl": -5599.0
     },
     "fullscan_news_put_put": {
       "n": 138,
@@ -44,10 +44,10 @@
       "pnl": -798.0
     },
     "fullscan_put_engine_put": {
-      "n": 17,
-      "wins": 5,
-      "win_rate": 29.0,
-      "pnl": -48.0
+      "n": 18,
+      "wins": 6,
+      "win_rate": 33.0,
+      "pnl": -31.0
     },
     "fullscan_whale_call": {
       "n": 11,

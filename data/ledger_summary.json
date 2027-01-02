@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2027-01-01T01:58:53.899580+00:00",
-  "equity": 86892.91,
-  "cash": 86024.45,
+  "generated_utc": "2027-01-02T02:06:22.239283+00:00",
+  "equity": 86893.17,
+  "cash": 86024.26,
   "closed_round_trips": 139,
   "wins": 32,
   "losses": 107,
@@ -14,10 +14,10 @@
   "unrealized_pnl": -100.0,
   "by_source": {
     "fullscan_momentum_call": {
-      "n": 234,
+      "n": 237,
       "wins": 61,
       "win_rate": 26.0,
-      "pnl": -7199.0
+      "pnl": -7621.0
     },
     "fullscan_news_put_put": {
       "n": 138,
@@ -38,10 +38,10 @@
       "pnl": -1110.0
     },
     "fullscan_put_engine_put": {
-      "n": 39,
+      "n": 40,
       "wins": 11,
       "win_rate": 28.0,
-      "pnl": -158.0
+      "pnl": -185.0
     },
     "fullscan_pead_call": {
       "n": 23,
